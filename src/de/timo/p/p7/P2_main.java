@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class P2_main {
     public static void main (String[] args) {
-        // TEST System.out.println(res(0) + ", " + res(1) + ", " + res(2) + ", " + res(3) + ", " + res(4) + ", " + res(5));
+        System.out.println(res(0) + ", " + res(1) + ", " + res(2) + ", " + res(3) + ", " + res(4) + ", " + res(5));
 
         // int[] bin = {1,0,1,1,0,1,0}; // 90 in Dezimalzahl
         int[] bin = {1, 0, 0, 0, 0};
