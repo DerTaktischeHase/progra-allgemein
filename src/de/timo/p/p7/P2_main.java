@@ -8,7 +8,8 @@ public class P2_main {
 
         // int[] bin = {1,0,1,1,0,1,0}; // 90 in Dezimalzahl
         int[] bin = {1, 0, 0, 0, 0};
-        System.out.print(Arrays.toString(bin) + " -> " + toDezi(bin));
+        System.out.print(Arrays.toString(bin) + " -> " + toDezi(toRArray(toRString(bin))));
+        System.out.println("\nUmwandlungen: " + toRString(bin) + " <- In beide Richtungen -> " + Arrays.toString(toRArray(toRString(bin))));
     }
 
     public static int toDezi(int[] array) {
@@ -19,6 +20,22 @@ public class P2_main {
             }
         }
         return ergebnis;
+    }
+
+    public static int[] toRArray(String binCode) {
+        int[] a = new int[binCode.length()];
+        for (int i = 0; i < binCode.length(); i++) {
+            a[i] = Integer.parseInt(binCode.substring(i, i+1));
+        }
+        return a;
+    }
+
+    public static String toRString(int[] array) {
+        String a = "";
+        for (int i = 0; i < array.length; i++) {
+            a += array[i];
+        }
+        return a;
     }
 
     public static int res(int pot) {
